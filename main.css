@@ -1,0 +1,19 @@
+body{
+    margin: 0;
+}
+
+nav{
+    background-color: #3F109C;
+    height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+p{
+    margin:  0;
+}
+
+.title-nav{
+    color: white
+    font-size: 33px;
+}
